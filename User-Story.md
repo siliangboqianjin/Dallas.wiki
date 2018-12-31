@@ -1,1 +1,2 @@
-This is a user story wiki
+This is a user story wiki.
+
